@@ -1,0 +1,19 @@
+@startuml
+title sequence
+
+actor user
+participant "BaseModule" as BM
+participant "MainPage" as MP
+
+activate user
+user -> BM: введет ?p=main
+activate BM
+BM -> MP: calls rendering function
+activate MP
+MP --> MP: creates page
+MP -> BM: returns generated page
+deactivate MP
+BM -> user: send page
+deactivate BM
+deactivate user
+@enduml

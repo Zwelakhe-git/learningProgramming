@@ -1,0 +1,1 @@
+sometimes if you're not sure where to get modules some vscode extensions for go can install them for you
