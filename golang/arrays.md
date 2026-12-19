@@ -19,3 +19,17 @@ nums := [3] { 1, 2, 3 }
 
 # questions
 * how do i delete elements from an array?
+
+when creating arrays by using var we might want to initialize them on the same line like we do with the ":=" assignment.
+
+```go
+var allowedImageTypes []string = []string {"image/png", "image/jpeg"}
+```
+
+OR, we could exclude the type on the left
+
+```go
+var allowedImageTypes []string = []string {"image/png", "image/jpeg"}
+```
+
+we cannot use const

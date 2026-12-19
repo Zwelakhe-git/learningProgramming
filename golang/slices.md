@@ -13,3 +13,12 @@ fmt.Printf("you have %d messages. capacity of the messageCotents slide is %d", l
 
 messages := make([]string, 0, 100)
 ```
+
+
+
+## checking if a slice contains an element
+
+```go
+slices.Contains(allowedImageTypes, contentType)
+```
+
